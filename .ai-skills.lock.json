@@ -1,0 +1,46 @@
+{
+  "count": 31,
+  "format": 1,
+  "locked": {
+    "osmani": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
+    "pocock": "558baad362af1352fb24c7998d758ba15ed8d581"
+  },
+  "sha256": "acf92628c9ee875350cb95d6c86754bb63aaf44fff3d8c901d186b673d303b45",
+  "skills": [
+    "accessibility-engineering",
+    "api-and-interface-design",
+    "browser-testing-with-devtools",
+    "ci-cd-and-automation",
+    "code-review-and-quality",
+    "code-simplification",
+    "constraint-driven-development",
+    "context-engineering",
+    "debugging-and-error-recovery",
+    "deprecation-and-migration",
+    "documentation-and-adrs",
+    "domain-modeling",
+    "doubt-driven-development",
+    "frontend-ui-engineering",
+    "git-workflow-and-versioning",
+    "grill-me",
+    "grill-with-docs",
+    "grilling",
+    "idea-refine",
+    "improve-codebase-architecture",
+    "incremental-implementation",
+    "interview-me",
+    "observability-and-instrumentation",
+    "performance-optimization",
+    "planning-and-task-breakdown",
+    "security-and-hardening",
+    "shipping-and-launch",
+    "source-driven-development",
+    "spec-driven-development",
+    "test-driven-development",
+    "using-agent-skills"
+  ],
+  "sources": {
+    "osmani": "addyosmani/agent-skills",
+    "pocock": "mattpocock/skills"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "project": "alm-project-standard",
+  "stacks": [
+    "python"
+  ],
+  "version": 2,
+  "wip": 3,
+  "models": []
+}

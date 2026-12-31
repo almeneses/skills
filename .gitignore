@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.engram/
+/.agents/skills/
+/.agents/ai-skills.previous.json
+/.agents/ai-skills.busy/
+/.agents/packs-*/
+*.pem
+*.key
+.venv/
+node_modules/
+target/
+__pycache__/
