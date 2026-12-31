@@ -38,7 +38,7 @@ def policy(checks):
         rules.append({'type':'required_status_checks','parameters':{
             'strict_required_status_checks_policy':True,
             'required_status_checks':[{'context':n} for n in names]}})
-    return dict(name='ai-project-main', target='branch', enforcement='active', bypass_actors=[],
+    return dict(name='alm-project-standard-main', target='branch', enforcement='active', bypass_actors=[],
                 conditions={'ref_name':{'include':['refs/heads/main'],'exclude':[]}}, rules=rules)
 
 
